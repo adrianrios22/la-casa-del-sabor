@@ -7,10 +7,10 @@
   <!-- =========================
        CAMBIAR PARA CADA CLIENTE
        ========================= -->
-  <title>Urban Burger | Restaurante</title>
+  <title>La Casa del Sabor | Restaurante</title>
   <meta
     name="description"
-    content="Hamburguesas artesanales, bebidas, entradas y mucho sabor."
+    content="Pizzas, hamburguesas, perros calientes, salchipapas, asados y mucho más."
   >
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -29,8 +29,8 @@
       --fondo-3: #171717;
       --tarjeta: #191919;
 
-      --principal: #f2b51d;
-      --principal-claro: #ffd45c;
+      --principal: #49e875;
+      --principal-claro: #b5ffc7;
 
       --texto: #ffffff;
       --texto-gris: #b7b7b7;
@@ -251,7 +251,7 @@
           rgba(0,0,0,.44) 67%,
           rgba(0,0,0,.20) 100%
         ),
-        url("https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=85&w=1800&auto=format&fit=crop");
+        url("./imagenes/hero.webp");
 
       background-size: cover;
       background-position: center;
@@ -263,7 +263,7 @@
       width: 500px;
       height: 500px;
       border-radius: 50%;
-      background: rgba(242,181,29,.10);
+      background: rgba(73,232,117,.10);
       filter: blur(100px);
       right: -100px;
       top: 60px;
@@ -282,8 +282,8 @@
       padding: 7px 14px;
       margin-bottom: 22px;
       border-radius: 999px;
-      border: 1px solid rgba(242,181,29,.35);
-      background: rgba(242,181,29,.08);
+      border: 1px solid rgba(73,232,117,.35);
+      background: rgba(73,232,117,.08);
       color: var(--principal);
       font-size: 12px;
       letter-spacing: 1.5px;
@@ -496,7 +496,7 @@
 
     .promo-box {
       background:
-        linear-gradient(120deg, #d89900, var(--principal), #ffd258);
+        linear-gradient(120deg, #1b8c40, var(--principal), #b7ffc6);
       color: #111;
       border-radius: 25px;
       padding: 45px;
@@ -831,18 +831,18 @@
     /* =======================================================
        MENÚ ESENCIAL - CAMBIAR COLORES EN :root AL INICIO
        ======================================================= */
-    .menu-esencial {background: radial-gradient(ellipse at 15% 0%,rgba(242,181,29,.07),transparent 55%),var(--fondo-2);}
+    .menu-esencial {background: radial-gradient(ellipse at 15% 0%,rgba(73,232,117,.07),transparent 55%),var(--fondo-2);}
     .menu-cabecera {margin-bottom:32px}
     .categorias-pestanas {display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px;scroll-margin-top:100px}
     .pestana-menu {cursor:pointer;display:flex;align-items:center;gap:9px;padding:13px 19px;border:1.5px solid #484848;border-radius:999px;background:#191919;color:#eee;font-weight:800;transition:border-color .25s,transform .25s,box-shadow .25s,background .25s}
     .pestana-menu:hover {border-color:var(--principal);transform:translateY(-2px)}
-    .pestana-menu.activa {border-color:var(--principal);color:var(--principal);background:#24200e;box-shadow:0 0 0 1px var(--principal),0 0 20px rgba(242,181,29,.26)}
+    .pestana-menu.activa {border-color:var(--principal);color:var(--principal);background:#14261a;box-shadow:0 0 0 1px var(--principal),0 0 20px rgba(73,232,117,.26)}
     .menu-distribucion {display:grid;grid-template-columns:minmax(0,1fr) 345px;gap:26px;align-items:start}
     .lista-productos {background:linear-gradient(150deg,#1c1c1c,#121212);border:1px solid #3a3a3a;border-radius:22px;padding:13px;min-width:0;perspective:1100px}
     .plato-item {position:relative;padding:18px 18px;border-radius:15px;border:2px solid transparent;background:transparent;margin:3px 0;transition:transform .34s cubic-bezier(.2,.9,.2,1.1),box-shadow .34s,border-color .34s,background .34s;z-index:1}
     .plato-item:not(:last-child):after {content:"";position:absolute;left:18px;right:18px;bottom:-4px;height:1px;background:#383838}
-    .plato-item:hover {border-color:#78621e;background:#25231c}
-    .plato-item.seleccionado {z-index:5;transform:translate3d(0,-6px,26px) scale(1.025);border-color:var(--principal);background:linear-gradient(110deg,#302713,#181818 65%);box-shadow:0 17px 0 -10px #9d720d,0 24px 38px #000b,0 0 25px rgba(242,181,29,.23)}
+    .plato-item:hover {border-color:#3da75e;background:#15261b}
+    .plato-item.seleccionado {z-index:5;transform:translate3d(0,-6px,26px) scale(1.025);border-color:var(--principal);background:linear-gradient(110deg,#172d1e,#181818 65%);box-shadow:0 17px 0 -10px #246c39,0 24px 38px #000b,0 0 25px rgba(73,232,117,.23)}
     .plato-linea {display:flex;align-items:center;gap:14px;justify-content:space-between}
     .plato-texto {min-width:0;flex:1}
     .plato-texto h3 {font-size:19px;font-weight:900;margin-bottom:4px}
@@ -851,7 +851,7 @@
     .plato-precio {color:var(--principal);font-weight:900;font-size:19px;white-space:nowrap}
     .elegir-plato,.sumar-plato {border:1px solid #777;border-radius:12px;padding:9px 13px;background:#111;color:white;font-weight:800;cursor:pointer;white-space:nowrap;transition:.2s}
     .elegir-plato:hover,.plato-item.seleccionado .elegir-plato {background:var(--principal);border-color:var(--principal);color:#111}
-    .detalle-plato {display:none;margin-top:15px;padding-top:14px;border-top:1px solid #5b4a21;animation:aparecer .25s ease}
+    .detalle-plato {display:none;margin-top:15px;padding-top:14px;border-top:1px solid #306c41;animation:aparecer .25s ease}
     .plato-item.seleccionado .detalle-plato {display:block}
     .detalle-plato label {display:block;font-size:13px;font-weight:700;color:#ddd;margin-bottom:7px}
     .detalle-plato textarea {width:100%;min-height:55px;resize:vertical;padding:11px;background:#101010;border:1px solid #555;border-radius:9px;color:#fff;font:inherit}
@@ -924,158 +924,69 @@
     }
 
 
-    /* ========================================================
-       INICIO MÓVIL — VERSIÓN 2 CON CARGA VERIFICADA
-       La ilustración conserva la tipografía, los íconos y la foto.
-       Los enlaces HTML se alinean encima de los botones dibujados.
-       Imagen externa: ./imagenes/portada.jpg?v=3
-       Escritorio conserva sus estilos originales.
-       ======================================================== */
-    .carrito-icono-referencia { display: none; }
 
-    @media (max-width: 720px) {
-      body { padding-bottom: max(72px, 18.75vw); }
-
-      /* Primeros 146 píxeles de la referencia: encabezado. */
-      html.portada-cargada header {
-        position: relative;
-        height: 16.898148vw;
-        border: 0;
-        backdrop-filter: none;
-        background: #050505 url("./imagenes/portada.jpg?v=3")
-                    left top / 100vw auto no-repeat;
-      }
-      html.portada-cargada header .nav { width: 100%; height: 100%; min-height: 0; padding: 0; }
-      html.portada-cargada header .logo {
-        position: absolute;
-        left: 4.7%; top: 18%; width: 51%; height: 64%;
-        opacity: 0;
-      }
-      html.portada-cargada header .menu-movil {
-        display: block;
-        position: absolute;
-        right: 3%; top: 12%; width: 12%; height: 75%;
-        padding: 0;
-        font-size: 0;
-        color: transparent;
-      }
-      html.portada-cargada header .nav-links { top: 100%; z-index: 1001; }
-      html.portada-cargada header .menu-movil:focus-visible,
-      html.portada-cargada header .logo:focus-visible {
-        outline: 3px solid #ffce00;
-        outline-offset: -3px;
-        opacity: 1;
-      }
-
-      /* Recorte por CSS: muestra la portada, excluye el carrito de ejemplo. */
-      html.portada-cargada .hero {
-        display: block;
-        height: 142.129630vw;
-        min-height: 0;
-        padding: 0;
-        background: #070707 url("./imagenes/portada.jpg?v=3")
-                    left -16.898148vw / 100vw auto no-repeat;
-      }
-      html.portada-cargada .hero::before, html.portada-cargada .hero::after { display: none; }
-      html.portada-cargada .hero > .contenedor,
-      html.portada-cargada .hero-contenido {
-        position: static;
-        width: 100%; max-width: none;
-        height: 100%; margin: 0; padding: 0;
-      }
-
-      /* Texto accesible: el aspecto visible está en el arte original. */
-      html.portada-cargada .hero-etiqueta, html.portada-cargada .hero h1, html.portada-cargada .hero p {
-        position: absolute;
-        width: 1px; height: 1px;
-        overflow: hidden;
-        clip-path: inset(50%);
-        white-space: nowrap;
-        padding: 0; margin: 0; border: 0;
-      }
-      html.portada-cargada .hero-botones { display: contents; }
-      html.portada-cargada .hero-botones a {
-        position: absolute;
-        z-index: 3;
-        display: block;
-        padding: 0; margin: 0; border: 0;
-        background: transparent;
-        box-shadow: none;
-        font-size: 0; color: transparent;
-        transform: none;
-        border-radius: 4.5vw;
-      }
-      html.portada-cargada .hero-botones .boton {
-        left: 6.134259%; top: 48.697068%;
-        width: 41.666667%; height: 6.921824%;
-      }
-      html.portada-cargada .hero-botones .boton-borde {
-        left: 6.134259%; top: 57.491857%;
-        width: 39.699074%; height: 6.677524%;
-      }
-      html.portada-cargada .hero-botones a:focus-visible {
-        outline: 3px solid white;
-        outline-offset: 3px;
-      }
-      html.portada-cargada .hero-botones a:active { background: rgb(255 255 255 / 12%); }
-      html.portada-cargada .hero-botones a:hover { transform: none; background: transparent; }
-      .beneficios { margin-top: 0; }
-      html.portada-cargada body.inicio-visible .whatsapp-flotante { visibility: hidden; }
-
-      /* Carrito real: nunca se utilizan los $42.000 impresos en la foto. */
-      .barra-carrito-movil {
-        display: grid;
-        grid-template-columns: 1.33fr .9fr 1fr;
-        gap: 0;
-        min-height: 72px;
-        height: 18.75vw;
-        padding: 2.8vw 2.7vw 3vw 4.7vw;
-        border-top: 2px solid #efbd29;
-        background: linear-gradient(115deg, #101010, #0d0d0d);
-        box-shadow: none;
-        font-family: Arial, sans-serif;
-        font-size: 3.7vw;
-        font-weight: 700;
-        text-align: left;
-      }
-      .resumen-carrito-movil {
-        display: flex; align-items: center; gap: 3.4vw;
-        min-width: 0; white-space: nowrap;
-      }
-      .carrito-icono-referencia {
-        position: relative;
-        display: inline-flex;
-        width: 6.4vw; flex: 0 0 6.4vw;
-      }
-      .carrito-icono-referencia svg { width: 100%; height: auto; }
-      .carrito-insignia {
-        position: absolute;
-        top: -2.4vw; right: -1.9vw;
-        display: grid; place-items: center;
-        min-width: 4.4vw; height: 4.4vw;
-        padding: 0 .6vw;
-        border-radius: 50%;
-        color: #080808; background: #ffca05;
-        font-size: 2.9vw;
-      }
-      #totalMovil {
-        border-left: 1px solid #666;
-        text-align: center;
-        font-size: 4.4vw;
-        color: #ffc500;
-        white-space: nowrap;
-      }
-      .ver-carrito-movil {
-        display: grid; place-items: center;
-        min-height: 9vw;
-        padding: 1vw;
-        border: 1px solid #e8b932;
-        border-radius: 3.5vw;
-        white-space: nowrap;
-      }
-      .whatsapp-flotante { bottom: calc(max(72px, 18.75vw) + 14px); }
+    body {font-family:'Barlow',Arial,sans-serif;}
+    header {background:rgba(8,12,9,.84);backdrop-filter:blur(18px);}
+    .logo {font-family:'Barlow Condensed',Arial,sans-serif;line-height:1.05;font-size:26px;}
+    .logo-icono {background:#101a12;border:1px solid var(--principal);}
+    .hero {min-height:clamp(600px,50vw,720px);background:#080b08;isolation:isolate;display:flex;align-items:center;}
+    .hero > .contenedor {position:relative;z-index:2;}
+    .hero-contenido {width:49%;max-width:560px;padding:80px 0 100px;}
+    .hero::before {width:40vw;height:50%;background:#2bd85e19;filter:blur(110px);right:5%;top:25%;pointer-events:none;z-index:0;}
+    .hero::after {content:"";position:absolute;z-index:1;inset:0 0 0 46%;background:url('./imagenes/hero.webp') center 57% / cover no-repeat;mask-image:linear-gradient(90deg,transparent,#000 17%,#000 93%,transparent);pointer-events:none;}
+    .hero h1 {font-family:'Barlow Condensed','Arial Narrow',Arial,sans-serif;font-size:clamp(52px,6.6vw,94px);font-weight:900;letter-spacing:-.02em;line-height:.95;}
+    .hero h1 span {display:block;line-height:1.05;margin-top:7px;}
+    .hero p {font-size:18px;max-width:440px;}
+    .hero-etiqueta {display:inline-flex;gap:8px;}
+    .hero-icono-corona,.icono-cta {display:inline-block;width:24px;height:24px;flex-shrink:0;}
+    .icono-cta {margin-right:8px;}
+    .hero-botones {gap:12px;}
+    .boton {color:#08130a;}
+    .boton-borde {border-color:#53e874;color:#fff;}
+    .whatsapp-flotante {display:none;}
+    .carrito-en-vivo {color:var(--principal-claro);}
+    .carrito-icono-referencia {position:relative;display:inline-flex;width:26px;flex:0 0 26px;}
+    .carrito-icono-referencia svg {width:100%;height:auto;}
+    .carrito-insignia {position:absolute;top:-7px;right:-7px;display:grid;place-items:center;min-width:17px;height:17px;padding:0 3px;border-radius:50%;color:#07190b;background:var(--principal);font-size:10px;}
+    .resumen-carrito-movil {display:flex;align-items:center;gap:9px;white-space:nowrap;}
+    .ver-carrito-movil {border:1px solid var(--principal);border-radius:10px;padding:8px 10px;white-space:nowrap;}
+    .selector-tamano {background:#101810;color:white;width:100%;padding:10px 12px;border:1px solid #4f9f62;border-radius:9px;font:inherit;margin-bottom:12px;}
+    .plato-texto p:empty {display:none;}
+    [hidden] {display:none!important;}
+    @property --recorrido-borde {syntax:'<angle>';initial-value:0deg;inherits:false;}
+    @keyframes recorrer-borde {to{--recorrido-borde:360deg;}}
+    .pestana-menu.activa,.elegir-plato,.carrito-lateral,.boton-finalizar,.plato-item.seleccionado {
+       border:2px solid transparent;background:linear-gradient(#121a14,#121a14) padding-box,conic-gradient(from var(--recorrido-borde),#175d2d,#4cff79,#c7ffd5,#175d2d) border-box;animation:recorrer-borde 4s linear infinite;
     }
-
+    .elegir-plato:hover,.plato-item.seleccionado .elegir-plato {background:var(--principal);border-color:var(--principal);color:#08130a;}
+    .boton-finalizar {color:#fff;}
+    .plato-item.seleccionado {box-shadow:0 8px 25px #36fc6924;}
+    .sumar-plato {color:#07190b;}
+    .nosotros-img img {object-fit:cover;object-position:center 54%;}
+    @media(max-width:720px){
+      header .nav {min-height:66px;}
+      .nav-links {top:66px;}
+      .logo {font-size:23px;}
+      .logo-icono {width:36px;height:36px;}
+      .hero {min-height:0;display:block;padding:0;}
+      .hero>.contenedor {display:flex;flex-direction:column;}
+      .hero-contenido {width:100%;padding:35px 0 0;max-width:none;text-align:left;}
+      .hero-etiqueta {margin-bottom:12px;font-size:11px;}
+      .hero h1 {font-size:clamp(44px,11vw,64px);margin-bottom:12px;}
+      .hero h1 span {margin-top:0;}
+      .hero p {font-size:15px;margin-bottom:16px;max-width:360px;}
+      .hero::after {position:relative;display:block;inset:auto;width:100%;height:clamp(285px,83vw,450px);margin-top:6px;background-position:center 57%;mask-image:linear-gradient(180deg,transparent,#000 12%,#000 88%,transparent);}
+      .hero-botones a {min-height:44px;padding:0 14px;font-size:14px;}
+      .hero-botones .icono-cta {width:18px;height:18px;}
+      .menu-esencial {padding-top:40px;}
+      .barra-carrito-movil {padding:9px 12px calc(9px + env(safe-area-inset-bottom));min-height:64px;font-size:13px;gap:8px;background:#111713;}
+      .barra-carrito-movil strong {font-size:17px;}
+      body {padding-bottom:calc(70px + env(safe-area-inset-bottom));}
+      .ver-carrito-movil {padding:7px;}
+      .detalle-acciones {flex-wrap:wrap;}
+    }
+    @media(max-width:370px){.barra-carrito-movil {font-size:11px}.barra-carrito-movil strong{font-size:14px}.resumen-carrito-movil{gap:5px}.ver-carrito-movil{padding:5px}}
+    @media(prefers-reduced-motion:reduce){.pestana-menu.activa,.elegir-plato,.carrito-lateral,.boton-finalizar,.plato-item.seleccionado{animation:none}}
   </style>
 </head>
 
@@ -1099,7 +1010,7 @@
         </div>
 
         <div>
-          URBAN <span>BURGER</span>
+          LA CASA <span>DEL SABOR</span>
         </div>
 
       </a>
@@ -1117,7 +1028,7 @@
 
         <a href="#ubicacion">Ubicación</a>
 
-        <a href="#redes">Redes</a>
+
 
       </nav>
 
@@ -1153,24 +1064,21 @@
 
           <div class="hero-etiqueta">
             <svg class="hero-icono-corona" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 7l5 4 5-7 5 7 5-4-2 12H4L2 7Z"/><path d="M4 22h16"/></svg>
-            SABOR ARTESANAL
+            LA CASA DEL SABOR
           </div>
 
 
           <!-- CAMBIAR TEXTO PRINCIPAL -->
 
           <h1>
-            Hechas para
-            <span>disfrutar</span>
+            Donde cada antojo
+            <span>tiene sabor.</span>
           </h1>
 
 
           <p class="hero-texto-escritorio">
-            Hamburguesas artesanales, ingredientes frescos
-            y combinaciones creadas para convertir cualquier
-            antojo en una experiencia increíble.
+            Pizzas, hamburguesas y tus favoritos en un solo lugar. Arma tu pedido y disfruta.
           </p>
-          <p class="hero-texto-movil">Hamburguesas artesanales,<br>ingredientes frescos y<br>combinaciones únicas.</p>
 
 
           <div class="hero-botones">
@@ -1179,8 +1087,8 @@
               <svg class="icono-cta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11V9a8 8 0 0 1 16 0v2"/><path d="M3 11h18v5H3z"/><path d="M5 16v3h14v-3"/><path d="M2 22h20"/></svg> Ver menú ↓
             </a>
 
-            <a href="#nosotros" class="boton-borde">
-              <svg class="icono-cta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> Conócenos
+            <a href="https://wa.me/573016537905" target="_blank" rel="noopener" class="boton-borde">
+              <svg class="icono-cta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg> Contáctanos
             </a>
 
           </div>
@@ -1312,16 +1220,16 @@
           <div>
 
             <p>
-              PROMOCIÓN DESTACADA
+              PARA COMPARTIR
             </p>
 
             <h2>
-              Combo<br>
-              especial
+              Salchipapas<br>
+              salvajes
             </h2>
 
             <p>
-              Hamburguesa + papas + bebida
+              Opciones para compartir de 2 a 5 personas.
             </p>
 
           </div>
@@ -1350,7 +1258,7 @@
         <div class="nosotros-img">
 
           <img
-            src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?q=85&w=1000&auto=format&fit=crop"
+            src="./imagenes/hero.webp"
             alt="Restaurante"
           >
 
@@ -1360,7 +1268,7 @@
         <div class="nosotros-texto">
 
           <p class="mini-titulo">
-            Nuestra historia
+            Nuestro sabor
           </p>
 
           <h2 class="titulo-seccion">
@@ -1369,24 +1277,22 @@
           </h2>
 
           <p>
-            Urban Burger nació con una idea sencilla:
+            En La Casa del Sabor disfrutamos
             preparar comida deliciosa con ingredientes frescos,
             buenas porciones y una experiencia que haga
             querer volver.
           </p>
 
           <p>
-            Esta sección está preparada para que cada cliente
-            pueda contar la historia de su restaurante,
-            negocio o emprendimiento.
+            Pizzas, hamburguesas, perros calientes, salchipapas y asados: elige tu antojo y arma tu pedido a tu gusto.
           </p>
 
 
           <a
-            href="#ubicacion"
+            href="https://wa.me/573016537905" target="_blank" rel="noopener"
             class="boton"
           >
-            Visítanos
+            Contáctanos
           </a>
 
         </div>
@@ -1435,7 +1341,7 @@
             <!-- CAMBIAR PARA CADA CLIENTE -->
 
             <p>
-              Funza, Cundinamarca
+              Consulta la dirección por WhatsApp
             </p>
 
           </div>
@@ -1454,8 +1360,7 @@
             <!-- CAMBIAR PARA CADA CLIENTE -->
 
             <p>
-              Lunes a domingo<br>
-              12:00 p. m. - 10:00 p. m.
+              Consulta nuestro horario por WhatsApp
             </p>
 
           </div>
@@ -1474,8 +1379,8 @@
             <!-- CAMBIAR PARA CADA CLIENTE -->
 
             <p>
-              +57 300 123 4567<br>
-              restaurante@email.com
+              <a href="https://wa.me/573016537905" target="_blank" rel="noopener">+57 301 653 7905</a><br>
+              
             </p>
 
           </div>
@@ -1492,66 +1397,7 @@
          REDES SOCIALES
          ======================================== -->
 
-    <section id="redes">
 
-      <div class="contenedor">
-
-
-        <div class="cabecera-seccion">
-
-          <p class="mini-titulo">
-            Síguenos
-          </p>
-
-          <h2 class="titulo-seccion">
-            Encuéntranos en <span>redes</span>
-          </h2>
-
-          <p class="texto-seccion">
-            Conoce nuestras novedades,
-            promociones y productos.
-          </p>
-
-        </div>
-
-
-        <div class="redes-grid">
-
-
-          <!-- CAMBIAR LINKS PARA CADA CLIENTE -->
-
-          <a
-            class="red-social"
-            href="https://instagram.com"
-            target="_blank"
-          >
-            📸 Instagram
-          </a>
-
-
-          <a
-            class="red-social"
-            href="https://facebook.com"
-            target="_blank"
-          >
-            👍 Facebook
-          </a>
-
-
-          <a
-            class="red-social"
-            href="https://tiktok.com"
-            target="_blank"
-          >
-            🎵 TikTok
-          </a>
-
-
-        </div>
-
-      </div>
-
-    </section>
 
 
   </main>
@@ -1578,7 +1424,7 @@
             </div>
 
             <div>
-              URBAN <span>BURGER</span>
+              LA CASA <span>DEL SABOR</span>
             </div>
 
           </a>
@@ -1627,15 +1473,15 @@
           </a>
 
           <a href="#menu">
-            Bebidas
+            Salchipapas
           </a>
 
           <a href="#menu">
-            Entradas
+            Perros calientes
           </a>
 
           <a href="#menu">
-            Postres
+            Pizzas
           </a>
 
         </div>
@@ -1650,16 +1496,14 @@
           <!-- CAMBIAR -->
 
           <p>
-            📞 +57 300 123 4567
+            📞 <a href="https://wa.me/573016537905" target="_blank" rel="noopener">+57 301 653 7905</a>
           </p>
 
           <p>
-            📍 Funza, Cundinamarca
+            📍 Consulta la dirección por WhatsApp
           </p>
 
-          <p>
-            ✉ restaurante@email.com
-          </p>
+
 
         </div>
 
@@ -1669,7 +1513,7 @@
 
       <div class="copyright">
 
-        © 2026 Urban Burger · Todos los derechos reservados
+        © 2026 La Casa del Sabor · Todos los derechos reservados
 
       </div>
 
@@ -1686,7 +1530,7 @@
 
   <a
     class="whatsapp-flotante"
-    href="https://wa.me/573144073259"
+    href="https://wa.me/573016537905"
     target="_blank"
     aria-label="WhatsApp"
   >
@@ -1772,104 +1616,920 @@
   <script>
   /* ========================================================
      CONFIGURACIÓN - CAMBIAR POR CADA RESTAURANTE
-     Número conservado del sistema original del archivo recibido.
+     WhatsApp configurado con código de país Colombia (+57).
      ======================================================== */
   (() => {
-    const WHATSAPP = "573144073259";
-    const RESTAURANTE = "URBAN BURGER";
+    const WHATSAPP = "573016537905"; // Número leído en la carta; confirmar antes de publicar
+    const RESTAURANTE = "LA CASA DEL SABOR";
 
     /* ========================================================
        PRODUCTOS - NOMBRE, RECETA, PRECIO Y CATEGORÍA
-       12 productos conservados del HTML original.
+       73 productos de la carta, con opciones de tamaño.
        Para añadir platos, copiar un objeto y cambiar sus datos.
        ======================================================== */
     const PRODUCTOS = [
-    {
-        "id": "1",
-        "categoria": "Hamburguesas",
-        "nombre": "Burger Clásica",
-        "descripcion": "Carne artesanal, queso cheddar,\n                vegetales frescos y salsa especial.",
-        "precio": 18000
-    },
-    {
-        "id": "2",
-        "categoria": "Hamburguesas",
-        "nombre": "Burger Doble",
-        "descripcion": "Doble carne, doble queso,\n                tocineta y salsa de la casa.",
-        "precio": 24000
-    },
-    {
-        "id": "3",
-        "categoria": "Hamburguesas",
-        "nombre": "Burger Especial",
-        "descripcion": "Carne artesanal, queso,\n                cebolla caramelizada y salsa premium.",
-        "precio": 22000
-    },
-    {
-        "id": "4",
-        "categoria": "Bebidas",
-        "nombre": "Limonada Natural",
-        "descripcion": "Preparada al momento\n                con limón fresco y hielo.",
-        "precio": 7000
-    },
-    {
-        "id": "5",
-        "categoria": "Bebidas",
-        "nombre": "Gaseosa",
-        "descripcion": "Diferentes sabores\n                para acompañar tu comida.",
-        "precio": 5000
-    },
-    {
-        "id": "6",
-        "categoria": "Bebidas",
-        "nombre": "Bebida Especial",
-        "descripcion": "Refrescante mezcla\n                preparada especialmente para la casa.",
-        "precio": 9000
-    },
-    {
-        "id": "7",
-        "categoria": "Entradas",
-        "nombre": "Papas Clásicas",
-        "descripcion": "Papas crocantes\n                recién preparadas.",
-        "precio": 8000
-    },
-    {
-        "id": "8",
-        "categoria": "Entradas",
-        "nombre": "Papas Especiales",
-        "descripcion": "Papas con queso,\n                salsa especial y toppings.",
+  {
+    "id": "1",
+    "categoria": "Hamburguesas",
+    "nombre": "Carne",
+    "precio": 13000,
+    "descripcion": ""
+  },
+  {
+    "id": "2",
+    "categoria": "Hamburguesas",
+    "nombre": "Pollo",
+    "precio": 13000,
+    "descripcion": ""
+  },
+  {
+    "id": "3",
+    "categoria": "Hamburguesas",
+    "nombre": "Doble carne",
+    "precio": 18000,
+    "descripcion": ""
+  },
+  {
+    "id": "4",
+    "categoria": "Hamburguesas",
+    "nombre": "Mixta",
+    "precio": 18000,
+    "descripcion": ""
+  },
+  {
+    "id": "5",
+    "categoria": "Hamburguesas",
+    "nombre": "Gratinada",
+    "precio": 16000,
+    "descripcion": ""
+  },
+  {
+    "id": "6",
+    "categoria": "Pizzas",
+    "nombre": "Jamón",
+    "precio": 13000,
+    "descripcion": "Jamón.",
+    "variantes": [
+      {
+        "nombre": "Personal · 4 porciones",
         "precio": 13000
-    },
-    {
-        "id": "9",
-        "categoria": "Entradas",
-        "nombre": "Pollo Crunch",
-        "descripcion": "Pollo crocante\n                acompañado de salsa de la casa.",
+      },
+      {
+        "nombre": "Small · 6 porciones",
+        "precio": 21000
+      },
+      {
+        "nombre": "Medium · 8 porciones",
+        "precio": 27000
+      },
+      {
+        "nombre": "Large · 12 porciones",
+        "precio": 37000
+      },
+      {
+        "nombre": "XLarge · 15 porciones",
+        "precio": 47000
+      }
+    ]
+  },
+  {
+    "id": "7",
+    "categoria": "Pizzas",
+    "nombre": "Salami",
+    "precio": 14000,
+    "descripcion": "Salami.",
+    "variantes": [
+      {
+        "nombre": "Personal · 4 porciones",
+        "precio": 14000
+      },
+      {
+        "nombre": "Small · 6 porciones",
+        "precio": 22000
+      },
+      {
+        "nombre": "Medium · 8 porciones",
+        "precio": 30000
+      },
+      {
+        "nombre": "Large · 12 porciones",
+        "precio": 39000
+      },
+      {
+        "nombre": "XLarge · 15 porciones",
+        "precio": 49000
+      }
+    ]
+  },
+  {
+    "id": "8",
+    "categoria": "Pizzas",
+    "nombre": "Pepperoni",
+    "precio": 15000,
+    "descripcion": "Pepperoni.",
+    "variantes": [
+      {
+        "nombre": "Personal · 4 porciones",
+        "precio": 15000
+      },
+      {
+        "nombre": "Small · 6 porciones",
+        "precio": 24000
+      },
+      {
+        "nombre": "Medium · 8 porciones",
+        "precio": 32000
+      },
+      {
+        "nombre": "Large · 12 porciones",
+        "precio": 40000
+      },
+      {
+        "nombre": "XLarge · 15 porciones",
+        "precio": 50000
+      }
+    ]
+  },
+  {
+    "id": "9",
+    "categoria": "Pizzas",
+    "nombre": "Pizza perro",
+    "precio": 15000,
+    "descripcion": "Jamón, queso y papa chongo.",
+    "variantes": [
+      {
+        "nombre": "Personal · 4 porciones",
+        "precio": 15000
+      },
+      {
+        "nombre": "Small · 6 porciones",
+        "precio": 23000
+      },
+      {
+        "nombre": "Medium · 8 porciones",
+        "precio": 30000
+      },
+      {
+        "nombre": "Large · 12 porciones",
+        "precio": 40000
+      },
+      {
+        "nombre": "XLarge · 15 porciones",
+        "precio": 49000
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "categoria": "Pizzas",
+    "nombre": "Napolitana",
+    "precio": 14000,
+    "descripcion": "Tomate, queso y orégano.",
+    "variantes": [
+      {
+        "nombre": "Personal · 4 porciones",
+        "precio": 14000
+      },
+      {
+        "nombre": "Small · 6 porciones",
+        "precio": 24000
+      },
+      {
+        "nombre": "Medium · 8 porciones",
+        "precio": 29000
+      },
+      {
+        "nombre": "Large · 12 porciones",
+        "precio": 38000
+      },
+      {
+        "nombre": "XLarge · 15 porciones",
+        "precio": 46000
+      }
+    ]
+  },
+  {
+    "id": "11",
+    "categoria": "Pizzas",
+    "nombre": "Hawaiana",
+    "precio": 16000,
+    "descripcion": "Piña y jamón.",
+    "variantes": [
+      {
+        "nombre": "Personal · 4 porciones",
         "precio": 16000
-    },
-    {
-        "id": "10",
-        "categoria": "Postres",
-        "nombre": "Torta de Chocolate",
-        "descripcion": "Porción suave y chocolatosa,\n                perfecta para cerrar.",
-        "precio": 10000
-    },
-    {
-        "id": "11",
-        "categoria": "Postres",
-        "nombre": "Postre de la Casa",
-        "descripcion": "Una preparación especial\n                que cambia según disponibilidad.",
-        "precio": 12000
-    },
-    {
-        "id": "12",
-        "categoria": "Postres",
-        "nombre": "Dulce Especial",
-        "descripcion": "Preparación dulce\n                perfecta para acompañar una bebida.",
+      },
+      {
+        "nombre": "Small · 6 porciones",
+        "precio": 25000
+      },
+      {
+        "nombre": "Medium · 8 porciones",
+        "precio": 32000
+      },
+      {
+        "nombre": "Large · 12 porciones",
+        "precio": 42000
+      },
+      {
+        "nombre": "XLarge · 15 porciones",
+        "precio": 52000
+      }
+    ]
+  },
+  {
+    "id": "12",
+    "categoria": "Pizzas",
+    "nombre": "Hawaiana con tocineta",
+    "precio": 19000,
+    "descripcion": "Piña, jamón y tocineta.",
+    "variantes": [
+      {
+        "nombre": "Personal · 4 porciones",
+        "precio": 19000
+      },
+      {
+        "nombre": "Small · 6 porciones",
+        "precio": 28000
+      },
+      {
+        "nombre": "Medium · 8 porciones",
+        "precio": 35000
+      },
+      {
+        "nombre": "Large · 12 porciones",
+        "precio": 45000
+      },
+      {
+        "nombre": "XLarge · 15 porciones",
+        "precio": 57000
+      }
+    ]
+  },
+  {
+    "id": "13",
+    "categoria": "Pizzas",
+    "nombre": "Hawaiana con pollo",
+    "precio": 19000,
+    "descripcion": "Piña y pollo.",
+    "variantes": [
+      {
+        "nombre": "Personal · 4 porciones",
+        "precio": 19000
+      },
+      {
+        "nombre": "Small · 6 porciones",
+        "precio": 28000
+      },
+      {
+        "nombre": "Medium · 8 porciones",
+        "precio": 37000
+      },
+      {
+        "nombre": "Large · 12 porciones",
+        "precio": 46000
+      },
+      {
+        "nombre": "XLarge · 15 porciones",
+        "precio": 58000
+      }
+    ]
+  },
+  {
+    "id": "14",
+    "categoria": "Pizzas",
+    "nombre": "La Yulai",
+    "precio": 22000,
+    "descripcion": "Jamón, pollo y suiza.",
+    "variantes": [
+      {
+        "nombre": "Personal · 4 porciones",
+        "precio": 22000
+      },
+      {
+        "nombre": "Small · 6 porciones",
+        "precio": 30000
+      },
+      {
+        "nombre": "Medium · 8 porciones",
+        "precio": 38000
+      },
+      {
+        "nombre": "Large · 12 porciones",
+        "precio": 48000
+      },
+      {
+        "nombre": "XLarge · 15 porciones",
+        "precio": 59000
+      }
+    ]
+  },
+  {
+    "id": "15",
+    "categoria": "Pizzas",
+    "nombre": "Cuatro K",
+    "precio": 22000,
+    "descripcion": "Jamón, chorizo, butifarra y salami.",
+    "variantes": [
+      {
+        "nombre": "Personal · 4 porciones",
+        "precio": 22000
+      },
+      {
+        "nombre": "Small · 6 porciones",
+        "precio": 30000
+      },
+      {
+        "nombre": "Medium · 8 porciones",
+        "precio": 38000
+      },
+      {
+        "nombre": "Large · 12 porciones",
+        "precio": 48000
+      },
+      {
+        "nombre": "XLarge · 15 porciones",
+        "precio": 59000
+      }
+    ]
+  },
+  {
+    "id": "16",
+    "categoria": "Pizzas",
+    "nombre": "La Caprichosa",
+    "precio": 28000,
+    "descripcion": "Jamón, pollo, chorizo, butifarra, cebolla, champiñón y pimentón.",
+    "variantes": [
+      {
+        "nombre": "Personal · 4 porciones",
+        "precio": 28000
+      },
+      {
+        "nombre": "Small · 6 porciones",
+        "precio": 34000
+      },
+      {
+        "nombre": "Medium · 8 porciones",
+        "precio": 43000
+      },
+      {
+        "nombre": "Large · 12 porciones",
+        "precio": 55000
+      },
+      {
+        "nombre": "XLarge · 15 porciones",
+        "precio": 65000
+      }
+    ]
+  },
+  {
+    "id": "17",
+    "categoria": "Pizzas",
+    "nombre": "Champiñón y pollo",
+    "precio": 22000,
+    "descripcion": "",
+    "variantes": [
+      {
+        "nombre": "Personal · 4 porciones",
+        "precio": 22000
+      },
+      {
+        "nombre": "Small · 6 porciones",
+        "precio": 30000
+      },
+      {
+        "nombre": "Medium · 8 porciones",
+        "precio": 37000
+      },
+      {
+        "nombre": "Large · 12 porciones",
+        "precio": 48000
+      },
+      {
+        "nombre": "XLarge · 15 porciones",
+        "precio": 58000
+      }
+    ]
+  },
+  {
+    "id": "18",
+    "categoria": "Pizzas",
+    "nombre": "Ranchera y pollo",
+    "precio": 22000,
+    "descripcion": "",
+    "variantes": [
+      {
+        "nombre": "Personal · 4 porciones",
+        "precio": 22000
+      },
+      {
+        "nombre": "Small · 6 porciones",
+        "precio": 30000
+      },
+      {
+        "nombre": "Medium · 8 porciones",
+        "precio": 37000
+      },
+      {
+        "nombre": "Large · 12 porciones",
+        "precio": 48000
+      },
+      {
+        "nombre": "XLarge · 15 porciones",
+        "precio": 58000
+      }
+    ]
+  },
+  {
+    "id": "19",
+    "categoria": "Pizzas",
+    "nombre": "Pollo con maíz tierno",
+    "precio": 22000,
+    "descripcion": "",
+    "variantes": [
+      {
+        "nombre": "Personal · 4 porciones",
+        "precio": 22000
+      },
+      {
+        "nombre": "Small · 6 porciones",
+        "precio": 30000
+      },
+      {
+        "nombre": "Medium · 8 porciones",
+        "precio": 37000
+      },
+      {
+        "nombre": "Large · 12 porciones",
+        "precio": 48000
+      },
+      {
+        "nombre": "XLarge · 15 porciones",
+        "precio": 58000
+      }
+    ]
+  },
+  {
+    "id": "20",
+    "categoria": "Pizzas",
+    "nombre": "Tocineta con maíz tierno",
+    "precio": 22000,
+    "descripcion": "",
+    "variantes": [
+      {
+        "nombre": "Personal · 4 porciones",
+        "precio": 22000
+      },
+      {
+        "nombre": "Small · 6 porciones",
+        "precio": 30000
+      },
+      {
+        "nombre": "Medium · 8 porciones",
+        "precio": 37000
+      },
+      {
+        "nombre": "Large · 12 porciones",
+        "precio": 48000
+      },
+      {
+        "nombre": "XLarge · 15 porciones",
+        "precio": 58000
+      }
+    ]
+  },
+  {
+    "id": "21",
+    "categoria": "Perros calientes",
+    "nombre": "Sencillo",
+    "precio": 6000,
+    "descripcion": ""
+  },
+  {
+    "id": "22",
+    "categoria": "Perros calientes",
+    "nombre": "Sencillo a la plancha",
+    "precio": 6000,
+    "descripcion": ""
+  },
+  {
+    "id": "23",
+    "categoria": "Perros calientes",
+    "nombre": "Gemelo",
+    "precio": 9000,
+    "descripcion": ""
+  },
+  {
+    "id": "24",
+    "categoria": "Perros calientes",
+    "nombre": "Italiano",
+    "precio": 9000,
+    "descripcion": "Queso mozzarella y salchicha."
+  },
+  {
+    "id": "25",
+    "categoria": "Perros calientes",
+    "nombre": "Italiano especial",
+    "precio": 10000,
+    "descripcion": ""
+  },
+  {
+    "id": "26",
+    "categoria": "Perros calientes",
+    "nombre": "Choriperro",
+    "precio": 10000,
+    "descripcion": "Chorizo y salchicha."
+  },
+  {
+    "id": "27",
+    "categoria": "Perros calientes",
+    "nombre": "Butiperro",
+    "precio": 10000,
+    "descripcion": "Butifarra y salchicha."
+  },
+  {
+    "id": "28",
+    "categoria": "Perros calientes",
+    "nombre": "Ranchero",
+    "precio": 11000,
+    "descripcion": "Salchicha súper ranchera."
+  },
+  {
+    "id": "29",
+    "categoria": "Perros calientes",
+    "nombre": "Pollo",
+    "precio": 11000,
+    "descripcion": "Salchicha, pollo y queso mozzarella."
+  },
+  {
+    "id": "30",
+    "categoria": "Perros calientes",
+    "nombre": "Medio suizo",
+    "precio": 9000,
+    "descripcion": ""
+  },
+  {
+    "id": "31",
+    "categoria": "Perros calientes",
+    "nombre": "Suizo",
+    "precio": 14000,
+    "descripcion": ""
+  },
+  {
+    "id": "32",
+    "categoria": "Perros calientes",
+    "nombre": "Italiano suizo",
+    "precio": 16000,
+    "descripcion": "Salchicha suiza y queso mozzarella."
+  },
+  {
+    "id": "33",
+    "categoria": "Perros calientes",
+    "nombre": "Salvaje",
+    "precio": 17000,
+    "descripcion": "Chorizo, carne, pollo, jamón, salchicha, maíz, butifarra y queso mozzarella."
+  },
+  {
+    "id": "34",
+    "categoria": "Salchipapas",
+    "nombre": "Sencilla",
+    "precio": 13000,
+    "descripcion": ""
+  },
+  {
+    "id": "35",
+    "categoria": "Salchipapas",
+    "nombre": "Sencilla gratinada",
+    "precio": 17000,
+    "descripcion": ""
+  },
+  {
+    "id": "36",
+    "categoria": "Salchipapas",
+    "nombre": "Chorizo y butifarra",
+    "precio": 17000,
+    "descripcion": ""
+  },
+  {
+    "id": "37",
+    "categoria": "Salchipapas",
+    "nombre": "Mixta",
+    "precio": 19000,
+    "descripcion": "Salchicha, carne y pollo."
+  },
+  {
+    "id": "38",
+    "categoria": "Salchipapas",
+    "nombre": "Suiza",
+    "precio": 17000,
+    "descripcion": ""
+  },
+  {
+    "id": "39",
+    "categoria": "Salchipapas",
+    "nombre": "Suiza ranchera",
+    "precio": 21000,
+    "descripcion": ""
+  },
+  {
+    "id": "40",
+    "categoria": "Salchipapas",
+    "nombre": "Pollo",
+    "precio": 17000,
+    "descripcion": ""
+  },
+  {
+    "id": "41",
+    "categoria": "Salchipapas",
+    "nombre": "Ranchera",
+    "precio": 17000,
+    "descripcion": ""
+  },
+  {
+    "id": "42",
+    "categoria": "Salchipapas",
+    "nombre": "Suizapollo",
+    "precio": 22000,
+    "descripcion": ""
+  },
+  {
+    "id": "43",
+    "categoria": "Salchipapas",
+    "nombre": "Pollo ranchera",
+    "precio": 22000,
+    "descripcion": ""
+  },
+  {
+    "id": "44",
+    "categoria": "Salchipapas salvajes",
+    "nombre": "Salvaje pequeña",
+    "precio": 24000,
+    "descripcion": "Para 2 personas. Salchicha, pollo, carne, butifarra y maíz."
+  },
+  {
+    "id": "45",
+    "categoria": "Salchipapas salvajes",
+    "nombre": "Salvajada de la casa",
+    "precio": 34000,
+    "descripcion": "Para 3 personas."
+  },
+  {
+    "id": "46",
+    "categoria": "Salchipapas salvajes",
+    "nombre": "Salvajada mediana",
+    "precio": 45000,
+    "descripcion": "Para 4 personas."
+  },
+  {
+    "id": "47",
+    "categoria": "Salchipapas salvajes",
+    "nombre": "Salvajada mega",
+    "precio": 60000,
+    "descripcion": "Para 5 personas. Salchicha, pollo, carne y butifarra."
+  },
+  {
+    "id": "48",
+    "categoria": "Mazorca desgranada",
+    "nombre": "Mixta",
+    "precio": 20000,
+    "descripcion": "Carne y pollo."
+  },
+  {
+    "id": "49",
+    "categoria": "Mazorca desgranada",
+    "nombre": "Pollo",
+    "precio": 18000,
+    "descripcion": ""
+  },
+  {
+    "id": "50",
+    "categoria": "Mazorca desgranada",
+    "nombre": "Butifarra y chorizo",
+    "precio": 17000,
+    "descripcion": ""
+  },
+  {
+    "id": "51",
+    "categoria": "Mazorca desgranada",
+    "nombre": "Queso gratinado",
+    "precio": 17000,
+    "descripcion": ""
+  },
+  {
+    "id": "52",
+    "categoria": "Mazorca desgranada",
+    "nombre": "Suiza",
+    "precio": 17000,
+    "descripcion": ""
+  },
+  {
+    "id": "53",
+    "categoria": "Mazorca desgranada",
+    "nombre": "Suiza ranchera",
+    "precio": 21000,
+    "descripcion": ""
+  },
+  {
+    "id": "54",
+    "categoria": "Mazorca desgranada",
+    "nombre": "Especial",
+    "precio": 25000,
+    "descripcion": "Carne, pollo, chorizo y butifarra."
+  },
+  {
+    "id": "55",
+    "categoria": "Chuzos desgranados",
+    "nombre": "Chorizo y butifarra",
+    "precio": 17000,
+    "descripcion": "Con bollo."
+  },
+  {
+    "id": "56",
+    "categoria": "Chuzos desgranados",
+    "nombre": "Suizo",
+    "precio": 17000,
+    "descripcion": "Con bollo."
+  },
+  {
+    "id": "57",
+    "categoria": "Chuzos desgranados",
+    "nombre": "Mixto",
+    "precio": 19000,
+    "descripcion": "Carne y pollo, con bollo."
+  },
+  {
+    "id": "58",
+    "categoria": "Chuzos desgranados",
+    "nombre": "Mixto especial",
+    "precio": 25000,
+    "descripcion": "Carne, pollo, chorizo y butifarra, con bollo."
+  },
+  {
+    "id": "59",
+    "categoria": "Chuzos desgranados",
+    "nombre": "Pollo",
+    "precio": 17000,
+    "descripcion": "Con bollo."
+  },
+  {
+    "id": "60",
+    "categoria": "Chuzos desgranados",
+    "nombre": "Suiza ranchera",
+    "precio": 22000,
+    "descripcion": "Con bollo."
+  },
+  {
+    "id": "61",
+    "categoria": "Asados",
+    "nombre": "Cerdo",
+    "precio": 20000,
+    "descripcion": "BBQ, 250 g con bollo o papa."
+  },
+  {
+    "id": "62",
+    "categoria": "Asados",
+    "nombre": "Carne",
+    "precio": 20000,
+    "descripcion": "250 g con bollo o papa."
+  },
+  {
+    "id": "63",
+    "categoria": "Asados",
+    "nombre": "Pechuga",
+    "precio": 20000,
+    "descripcion": "Acompañada de bollo o papa."
+  },
+  {
+    "id": "64",
+    "categoria": "Asados",
+    "nombre": "Chuleta BBQ",
+    "precio": 20000,
+    "descripcion": "Acompañada de bollo o papa."
+  },
+  {
+    "id": "65",
+    "categoria": "Asados",
+    "nombre": "Punta gorda",
+    "precio": 28000,
+    "descripcion": "250 g con bollo o papa."
+  },
+  {
+    "id": "66",
+    "categoria": "Asados",
+    "nombre": "Asado mixto",
+    "precio": 30000,
+    "descripcion": "350 g con bollo."
+  },
+  {
+    "id": "67",
+    "categoria": "Asados",
+    "nombre": "Asado mixto especial",
+    "precio": 32000,
+    "descripcion": "Papa, carne, pollo, chorizo y butifarra."
+  },
+  {
+    "id": "68",
+    "categoria": "Sándwiches",
+    "nombre": "Sencillo",
+    "precio": 10000,
+    "descripcion": "Jamón y queso mozzarella."
+  },
+  {
+    "id": "69",
+    "categoria": "Sándwiches",
+    "nombre": "Pollo",
+    "precio": 14000,
+    "descripcion": "Jamón, queso mozzarella y pollo."
+  },
+  {
+    "id": "70",
+    "categoria": "Adicionales",
+    "nombre": "Porción de papa",
+    "precio": 5000,
+    "descripcion": ""
+  },
+  {
+    "id": "71",
+    "categoria": "Adicionales",
+    "nombre": "Borde de queso",
+    "precio": 9000,
+    "descripcion": "Adicional para pizza. Indica a cuál pizza corresponde.",
+    "variantes": [
+      {
+        "nombre": "Personal · 4 porciones",
         "precio": 9000
-    }
+      },
+      {
+        "nombre": "Small · 6 porciones",
+        "precio": 12000
+      },
+      {
+        "nombre": "Medium · 8 porciones",
+        "precio": 16000
+      },
+      {
+        "nombre": "Large · 12 porciones",
+        "precio": 20000
+      }
+    ]
+  },
+  {
+    "id": "72",
+    "categoria": "Adicionales",
+    "nombre": "Pollo o suiza",
+    "precio": 5000,
+    "descripcion": "Adicional para pizza. Indica a cuál pizza corresponde.",
+    "variantes": [
+      {
+        "nombre": "Personal · 4 porciones",
+        "precio": 5000
+      },
+      {
+        "nombre": "Small · 6 porciones",
+        "precio": 6000
+      },
+      {
+        "nombre": "Large · 12 porciones",
+        "precio": 9000
+      },
+      {
+        "nombre": "XLarge · 15 porciones",
+        "precio": 10000
+      }
+    ]
+  },
+  {
+    "id": "73",
+    "categoria": "Adicionales",
+    "nombre": "Pimentón o cebolla",
+    "precio": 2000,
+    "descripcion": "Adicional para pizza. Indica a cuál pizza corresponde.",
+    "variantes": [
+      {
+        "nombre": "Personal · 4 porciones",
+        "precio": 2000
+      },
+      {
+        "nombre": "Small · 6 porciones",
+        "precio": 3000
+      },
+      {
+        "nombre": "Medium · 8 porciones",
+        "precio": 3000
+      },
+      {
+        "nombre": "Large · 12 porciones",
+        "precio": 4000
+      },
+      {
+        "nombre": "XLarge · 15 porciones",
+        "precio": 5000
+      }
+    ]
+  }
 ];
-    const ICONOS = {Hamburguesas:"🍔", Bebidas:"🥤", Entradas:"🍟", Postres:"🍰"};
+    const ICONOS = {"Hamburguesas":"🍔","Pizzas":"🍕","Perros calientes":"🌭","Salchipapas":"🍟","Salchipapas salvajes":"🍟","Mazorca desgranada":"🌽","Chuzos desgranados":"🍢","Asados":"🥩","Sándwiches":"🥪","Adicionales":"➕"};
+    const SKU = PRODUCTOS.flatMap(p=>p.variantes?p.variantes.map((v,i)=>({...p,id:p.id+"-"+i,nombre:p.nombre+" · "+v.nombre,precio:v.precio})):[p]);
     const formato = valor => "$" + Number(valor).toLocaleString("es-CO");
     const carrito = new Map();
     let categoriaActual = "Hamburguesas";
@@ -1878,18 +2538,7 @@
     /* ========================================================
        GUARDAR Y RECUPERAR EL CARRITO
        ======================================================== */
-    try {
-      const guardado = JSON.parse(localStorage.getItem("urban-burger-esencial-carrito") || "[]");
-      if(Array.isArray(guardado)) guardado.forEach(x => {
-        if(PRODUCTOS.some(p=>p.id===x.id) && Number.isInteger(x.cantidad) && x.cantidad>0 && x.cantidad<=100) {
-          const key = `${x.id}||${x.nota || ""}`;
-          carrito.set(key,{id:x.id,nota:String(x.nota||"").slice(0,180),cantidad:x.cantidad});
-        }
-      });
-    } catch(err) { console.warn("No se pudo recuperar el carrito",err); }
-    const guardar = () => {
-      try { localStorage.setItem("urban-burger-esencial-carrito",JSON.stringify([...carrito.values()])); } catch(err) {}
-    };
+    const guardar = () => {};
 
     /* ========================================================
        CATEGORÍAS ACTIVAS - BORDE QUE CAMBIA DE COLOR
@@ -1926,13 +2575,23 @@
         const receta=document.createElement("p");receta.textContent=p.descripcion;
         texto.append(titulo,receta);
         const acciones=document.createElement("div");acciones.className="plato-acciones";
-        const precio=document.createElement("span");precio.className="plato-precio";precio.textContent=formato(p.precio);
+        const precio=document.createElement("span");precio.className="plato-precio";precio.textContent=(p.variantes?"Desde ":"")+formato(p.precio);
         const elegir=document.createElement("button");elegir.className="elegir-plato";elegir.type="button";
         elegir.textContent=elegido===p.id?"Elegido ✓":"Elegir +";
         elegir.setAttribute("aria-expanded",String(elegido===p.id));
         elegir.addEventListener("click",()=>{elegido=elegido===p.id?null:p.id;renderizarMenu();});
         acciones.append(precio,elegir);fila.append(texto,acciones);tarjeta.append(fila);
         const detalles=document.createElement("div");detalles.className="detalle-plato";
+        let seleccionado=p;
+        if(p.variantes){
+          const tituloTam=document.createElement("label");tituloTam.textContent="Elige el tamaño";
+          const selector=document.createElement("select");selector.className="selector-tamano";selector.setAttribute("aria-label","Tamaño de "+p.nombre);
+          p.variantes.forEach((v,i)=>{const op=document.createElement("option");op.value=p.id+"-"+i;op.textContent=v.nombre+" — "+formato(v.precio);selector.append(op);});
+          const actualizarTam=()=>{seleccionado=SKU.find(x=>x.id===selector.value);precio.textContent=formato(seleccionado.precio);};
+          selector.addEventListener("change",actualizarTam);actualizarTam();
+          if(elegido!==p.id)precio.textContent="Desde "+formato(p.precio);
+          tituloTam.append(selector);detalles.append(tituloTam);
+        }
         const label=document.createElement("label");label.textContent="¿Alguna indicación para este plato?";
         const nota=document.createElement("textarea");nota.placeholder="Ejemplo: sin cebolla, salsa aparte";nota.maxLength=180;
         label.append(nota);
@@ -1940,12 +2599,12 @@
         const indicacion=document.createElement("span");indicacion.style.cssText="font-size:12px;color:#aaa";indicacion.textContent="Personaliza antes de agregar";
         const agregar=document.createElement("button");agregar.type="button";agregar.className="sumar-plato";agregar.textContent="🛒 Agregar al carrito";
         agregar.addEventListener("click",()=>{
-          const n=nota.value.trim();const key=`${p.id}||${n}`;
+          const n=nota.value.trim();const key=`${seleccionado.id}||${n}`;
           const anterior=carrito.get(key);
-          carrito.set(key,{id:p.id,nota:n,cantidad:(anterior?.cantidad||0)+1});
+          carrito.set(key,{id:seleccionado.id,nota:n,cantidad:(anterior?.cantidad||0)+1});
           guardar();actualizarCarrito();volarAlCarrito(agregar);
           agregar.textContent="✓ Agregado";
-          setTimeout(()=>{elegido=null;renderizarMenu();},450);
+          elegido=null;renderizarMenu();
         });
         filaAcciones.append(indicacion,agregar);detalles.append(label,filaAcciones);tarjeta.append(detalles);
         contenedorProductos.append(tarjeta);
@@ -1966,11 +2625,11 @@
       lista.replaceChildren();let cantidad=0,total=0;
       if(!carrito.size){const vacio=document.createElement("p");vacio.className="carrito-vacio";vacio.textContent="Aún no has elegido productos.";lista.append(vacio);}
       carrito.forEach((item,key)=>{
-        const p=PRODUCTOS.find(x=>x.id===item.id);if(!p)return;
+        const p=SKU.find(x=>x.id===item.id);if(!p)return;
         cantidad+=item.cantidad;total+=p.precio*item.cantidad;
         const fila=document.createElement("div");fila.className="item-carrito";
         const izquierda=document.createElement("div");izquierda.style.minWidth="0";
-        const nombre=document.createElement("strong");nombre.textContent=p.nombre;
+        const nombre=document.createElement("strong");nombre.textContent=p.nombre+" ("+p.categoria+")";
         const nota=document.createElement("small");nota.textContent=item.nota||"";
         const controles=document.createElement("div");controles.className="controles-cantidad";
         const menos=document.createElement("button");menos.type="button";menos.textContent="−";menos.setAttribute("aria-label",`Quitar ${p.nombre}`);menos.onclick=()=>modificar(key,-1);
@@ -2022,18 +2681,18 @@
     const entrega=document.getElementById("entregaPedido"),direccion=document.getElementById("direccionPedido"),campo=document.getElementById("campoDireccion");
     entrega.addEventListener("change",()=>{const domicilio=entrega.value==="Domicilio";campo.hidden=!domicilio;direccion.required=domicilio;});
     document.getElementById("formularioPedido").addEventListener("submit",e=>{
-      e.preventDefault();if(!carrito.size){alert("El carrito está vacío.");return;}
+      e.preventDefault();if(!WHATSAPP){alert("El WhatsApp del restaurante está pendiente de configurar.");return;}if(!carrito.size){alert("El carrito está vacío.");return;}
       const d=new FormData(e.currentTarget),lineas=[];let total=0;
       carrito.forEach(item=>{
-        const p=PRODUCTOS.find(x=>x.id===item.id);if(!p)return;
+        const p=SKU.find(x=>x.id===item.id);if(!p)return;
         const subtotal=p.precio*item.cantidad;total+=subtotal;
-        lineas.push(`${item.cantidad} x ${p.nombre}: ${formato(subtotal)}${item.nota?`\n   Nota: ${item.nota}`:""}`);
+        lineas.push(`${item.cantidad} x ${p.nombre} (${p.categoria}): ${formato(subtotal)}${item.nota?`\n   Nota: ${item.nota}`:""}`);
       });
       const mensaje=[`🍔 *NUEVO PEDIDO - ${RESTAURANTE}*`,"","*PRODUCTOS*",...lineas,"",`*Subtotal:* ${formato(total)}`,"*Domicilio:* Por confirmar","",`*Nombre:* ${d.get("nombre")}`,`*Teléfono:* ${d.get("telefono")}`,`*Entrega:* ${d.get("entrega")}`,...(d.get("entrega")==="Domicilio"?[`*Dirección:* ${d.get("direccion")}`]:[]),`*Pago:* ${d.get("pago")}`,`*Observaciones:* ${d.get("notas")||"Ninguna"}`,"","Por favor confirma disponibilidad y total final. ¡Gracias!"].join("\n");
       window.location.href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(mensaje)}`;
     });
     const enlaceContacto=document.querySelector(".whatsapp-flotante");
-    if(enlaceContacto)enlaceContacto.href=`https://wa.me/${WHATSAPP}`;
+    if(enlaceContacto)enlaceContacto.href=WHATSAPP?`https://wa.me/${WHATSAPP}`:"#ubicacion";
     renderizarMenu();actualizarCarrito();
   })();
   </script>
@@ -2050,42 +2709,8 @@
     }
   </script>
 
-  <!-- ========================================================
-       CARGA SEGURA DE PORTADA
-       La imagen está en imagenes/portada.jpg, según el repositorio actual.
-       La composición se activa solo cuando la imagen cargó bien.
-       Si falta la imagen, los textos y botones siguen visibles.
-       ======================================================== -->
-  <script id="cargaPortadaMovil">
-    (() => {
-      const pantallaMovil = window.matchMedia('(max-width: 720px)');
-      let cargaIniciada = false;
 
-      function cargarPortada() {
-        if (!pantallaMovil.matches || cargaIniciada) return;
-        cargaIniciada = true;
-        const portada = new Image();
-        portada.onload = () => {
-          if (portada.naturalWidth > 0 && portada.naturalHeight > 0) {
-            document.documentElement.classList.add('portada-cargada');
-          }
-        };
-        portada.onerror = () => {
-          cargaIniciada = false;
-          document.documentElement.classList.remove('portada-cargada');
-          console.warn('No se encontró imagenes/portada.jpg. Se mantiene el inicio con textos y botones visibles.');
-        };
-        portada.src = './imagenes/portada.jpg?v=3';
-      }
 
-      cargarPortada();
-      if (pantallaMovil.addEventListener) {
-        pantallaMovil.addEventListener('change', cargarPortada);
-      } else {
-        pantallaMovil.addListener(cargarPortada);
-      }
-    })();
-  </script>
 
 </body>
 </html>
